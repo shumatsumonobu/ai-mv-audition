@@ -1,0 +1,10 @@
+# 作業メモは公開しない
+WIP.md
+
+# Claude Code の手元の許可設定は公開しない
+.claude/settings.json
+.claude/settings.local.json
+
+# OS が作るファイル
+Thumbs.db
+.DS_Store
